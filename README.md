@@ -17,6 +17,11 @@
 <br>
 <br>
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=leejuyeon7852&theme=iceberg" /></a>
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img height="160" src="https://streak-stats.demolab.com?user=leejuyeon7852&theme=iceberg" />
+  </a>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leejuyeon7852&layout=compact&theme=nord&hide=javascript,css,html" />
+</p>
 
 </div>
